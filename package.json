@@ -1,0 +1,8 @@
+{
+  "name": "push-server-v2",
+  "version": "1.0.0",
+  "description": "Web Push 推送通知后端 - Vercel Serverless",
+  "dependencies": {
+    "web-push": "^3.6.0"
+  }
+}
